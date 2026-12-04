@@ -2,6 +2,29 @@
 # Anything after the ID/URL is ignored, so you can add a note.
 # Lines starting with # are ignored. To remove a game, delete its line.
 
-https://store.steampowered.com/app/1086940/Baldurs_Gate_3/
-1145360  Hades
-413150   Stardew Valley
+https://store.steampowered.com/app/1757300/Jump_Space/
+https://store.steampowered.com/app/1532200/Mars_First_Logistics/
+https://store.steampowered.com/app/2929250/over_the_hill
+https://store.steampowered.com/app/387990/Scrap_Mechanic/
+https://store.steampowered.com/app/3079190/PACS_Post_Apocalypse_Courier_Service/
+https://store.steampowered.com/app/1149460/ICARUS/
+https://store.steampowered.com/app/2253100/Everwind/
+https://store.steampowered.com/app/1489630/Carrier_Command_2
+https://store.steampowered.com/app/2116120/Incursion_Red_River/
+https://store.steampowered.com/app/1063420/Void_Crew/
+https://store.steampowered.com/app/738520/Breathedge/
+https://store.steampowered.com/app/1623730/Palworld/
+https://store.steampowered.com/app/251570/7_Days_to_Die/
+https://store.steampowered.com/app/367270/Angels_Fall_First/
+https://store.steampowered.com/app/1721110/Abyssus/
+https://store.steampowered.com/app/2570210/Eden_Crafters/
+
+
+https://store.steampowered.com/app/3015760/Ready_or_Not_Home_Invasion/
+https://store.steampowered.com/app/3174120/Ready_or_Not_Dark_Waters/
+https://store.steampowered.com/app/4224910/Ready_or_Not_Boiling_Point/
+https://store.steampowered.com/app/5354180/Ready_or_Not_The_Fifth_Gate/
+
+
+
+
