@@ -1,0 +1,32 @@
+name: Steam sale monitor
+
+on:
+  schedule:
+    # 18:37 UTC = 19:37 Stockholm (winter), shortly after Steam's daily 10:00 PT sale switch
+    - cron: "37 18 * * *"
+  workflow_dispatch:      # lets you run it manually from the Actions tab
+  push:
+    paths: [games.txt]    # check right away when you add a game
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check prices
+        run: python3 steam_sale_monitor.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          STEAM_COUNTRY: se
+      - name: Save state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update sale state"
+            git push
+          fi
