@@ -1,0 +1,7 @@
+# One game per line. Paste the Steam store URL or just the app ID.
+# Anything after the ID/URL is ignored, so you can add a note.
+# Lines starting with # are ignored. To remove a game, delete its line.
+
+https://store.steampowered.com/app/1086940/Baldurs_Gate_3/
+1145360  Hades
+413150   Stardew Valley
