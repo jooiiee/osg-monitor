@@ -16,8 +16,24 @@ https://store.steampowered.com/app/1623730/Palworld/
 https://store.steampowered.com/app/367270/Angels_Fall_First/
 https://store.steampowered.com/app/1721110/Abyssus/
 https://store.steampowered.com/app/2570210/Eden_Crafters/
+https://store.steampowered.com/app/2870790/Dumpster_Gang/
+https://store.steampowered.com/app/1805110/Solarpunk/
+https://store.steampowered.com/app/953880/First_Class_Trouble/
+https://store.steampowered.com/app/1203620/Enshrouded/
+https://store.steampowered.com/app/1705180/Gunner_HEAT_PC/
+https://store.steampowered.com/app/5279840/SCRAPSCRAP/
+
+# Not Coop
+https://store.steampowered.com/app/3997240/Osta/
+
+# To Be Released
+https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy/
+https://store.steampowered.com/app/2915770/Rescue_Ops_Wildfire/
+https://store.steampowered.com/app/3727390/The_Expanse_Osiris_Reborn/
+https://store.steampowered.com/app/1871460/Beasts_of_Steel/
 
 
+# DLC
 https://store.steampowered.com/app/3015760/Ready_or_Not_Home_Invasion/
 https://store.steampowered.com/app/3174120/Ready_or_Not_Dark_Waters/
 https://store.steampowered.com/app/4224910/Ready_or_Not_Boiling_Point/
